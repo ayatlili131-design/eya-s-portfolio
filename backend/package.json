@@ -1,0 +1,13 @@
+{
+  "name": "hack-for-hope-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bootstrap": "node scripts/bootstrap.mjs",
+    "seed": "node scripts/seed.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "pocketbase": "0.21.5"
+  }
+}
